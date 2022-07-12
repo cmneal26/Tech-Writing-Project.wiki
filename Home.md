@@ -1,3 +1,7 @@
-## Free Free API Education Repo Wiki
+# Free Free API Education
 
-**One Word**: `Harry Potter Magical API Academy" 
+**One Word**: `Harry Potter Magical API Academy"
+
+## Harry Potter Magical API Academy
+
+ 
