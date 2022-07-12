@@ -50,33 +50,9 @@ So, the books were a world-wide it, but nothing compared to this world-shaking `
   ## how to avoid public bad responses to the plan
   ## How To Get Our `#orphans-turned-tech-heroes` that have non-legal working ages their deserved accolades and money.
 
-# A Revolution In Culture
-
-In some ways, science fiction authors have been better analysts about the future than our current forecasters. So, let me tell you a little story. Imagine in a world in which the Harry Potter Magical API Institution is respected at the global level. Because our graduates take an oath to train just two students in the Free Free API Education methodology when they exit the program, before they die. And pay it forward, so on, and so forth.
-
-# What do we do when people get upset at what we do?
-
-This is funny. If we have nothing to hide, why should be apologize? 
-
-In fact, let me introduce you to the "analytic philosophy stack" of The Harry Potter Magical API Institution. This is like a tech stack, but it's using the taxonomies of modern analytic philosophy, and not software engineering.
-
-logic: at the end of the day, formal logic is the king of modern analytic philosophy. But we haven't forgotten creativity =)
-
-epistemology: reliabilism (we recognize that non-human animals have knowledge, and that this externalist view, however antiquated is correct)
-
-metaphysics: we don't like it, but we must respect it. We know that, because the logical positivists and the verificationist criteria of meaning were the sad ends to this.
-
-moral philosophy: we are hardcore moral realists. We are also consequentialists. And this means that sometimes we recognize hard decisions need to be made.
-
-philosophy of science: of course we are scientific realists (just like most practicing scientists).
 
 
-## Future Goals
 
-- All mammals should by default be in the realm of moral considerability. All graduates of our academy endorse this value.
-- So, here's a question that moral realists have to take very seriously. "If a cat, like a human, is one moral agent among many, why is a fish or a bacteria not also a moral agent?"
-- and if their pet moral theory of choice can't help them answer that question, perhaps there is a problem with not just the implementation but the approach.
-- What we need is a return to old school reliabilism in epistemology. It was simple, and, well, reliable =p
 
 
 
