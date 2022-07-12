@@ -14,6 +14,9 @@ Our `#orphans-turned-tech-heroes` don't need to worry about unemployment when th
 
 This is very simple. So, we have a special team made up entirely of graduates of the academy. Like a digital Batman, they run a tight data analysis and monitoring ship. If there are corrupt politicians, murderers, and the up-and-coming dictator on the rise, well, the `WORLD PEACE SQUAD` is on it. They take all the assets from that 'bad asset'. And that money funds the academy.   
 
+## How Do We Gain Credibility As an Institution?
+
+
    
 
 
