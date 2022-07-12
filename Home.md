@@ -32,10 +32,12 @@ Just like We need Disney's influence, in this tempestuous political climate, Dis
 
 This is a low-risk investment. Even if it totally bombed, the credibility and other factors alone could very well be worth the cost.
 
+## What do we do with the bad press about the `World Peace Squad`?
+
 ## Problems To Be Addressed
   - how to avoid public bad responses to the plan
 
-## What do we do with the bad press about the `World Peace Squad`?
+
 
 Why hide what we do if it's good? Instead, we admit to it. 
 
