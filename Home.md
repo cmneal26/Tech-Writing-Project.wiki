@@ -19,7 +19,10 @@ Whenever the `WORLD PEACE SQUAD` takes a new asset from a bad asset, it gets pub
 ## How Do We Gain Credibility As an Institution?
 
 This might seem difficult, but it's not. We partner with Disney. No one messes with Disney. People think that the companies with the most influence on American culture are the ones with the money, but that's actually not true when it comes to what America values. The Lion King. The Little Mermaid..etc. `You mess with Disney, you mess with AMERICA`.
-   
+
+## How Do We Gain The Initial Round Of Funding?
+
+Simple. Show Elon Musk this wiki.   
 
 
 ## Problems To Be Addressed
