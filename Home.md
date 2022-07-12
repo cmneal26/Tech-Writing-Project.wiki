@@ -54,6 +54,10 @@ So, the books were a world-wide it, but nothing compared to this world-shaking `
 
 In some ways, science fiction authors have been better analysts about the future than our current forecasters. So, let me tell you a little story. Imagine in a world in which the Harry Potter Magical API Institution is respected at the global level. Because our graduates take an oath to train just two students in the Free Free API Education methodology when they exit the program, before they die. And pay it forward, so on, and so forth.
 
-What do you do when
+# What do we do when people get upset at what we do?
+
+This is funny. If we have nothing to hide, why should be apologize? 
+
+In fact, let me introduce you to the "analytic philosophy stack" of The Harry Potter Magical API Institution. This is like a tech stack, but it's using the taxonomies of modern analytic philosophy, and not software engineering.
 
  
