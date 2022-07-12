@@ -22,7 +22,11 @@ This might seem difficult, but it's not. We partner with Disney. No one messes w
 
 ## How Do We Gain The Initial Round Of Funding?
 
-Simple. Show Elon Musk this wiki.   
+Simple. Show Elon Musk this wiki.
+
+## How do we get Disney on board?
+
+Just like We need Disney's influence, in this tempestuous political climate, Disney needs our charm: `#orphans-turned-tech-heroes`    
 
 
 ## Problems To Be Addressed
