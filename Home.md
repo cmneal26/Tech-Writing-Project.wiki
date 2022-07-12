@@ -6,7 +6,9 @@
 
 In almost every country in the world, for all of human history, the average orphanage has been awful. This isn't their fault -- resource allocation and all that. Moreover, the experiences of children coming out of those orphanages are awful in many different ways. But, unfortunately, it has been a rare government that can properly handle the complexities of seeing this particular population treated well. The fact is there just isn't enough money to do what needs to be done here. But we can fix this.
 
-Enter The Harry Potter Magical API Academy, an institution entirely under the purview of the Free Free API Education company (sorry government, we're a private institution and you cannot stop us from #orphans-turned-tech-heroes). 
+Enter The Harry Potter Magical API Academy, an institution entirely under the purview of the Free Free API Education company (sorry government, we're a private institution and you cannot stop us from realizing #orphans-turned-tech-heroes).
+
+ 
 
    
 
