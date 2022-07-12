@@ -28,6 +28,9 @@ Simple. Show Elon Musk this wiki.
 
 Just like We need Disney's influence, in this tempestuous political climate, Disney needs our charm: `#orphans-turned-tech-heroes`    
 
+## Why Would Elon Musk Invest In This???
+
+This is a low-risk investment. Even if it totally bombed, the credibility and other factors alone could very well be worth the cost.
 
 ## Problems To Be Addressed
   - how to avoid public bad responses to the plan
