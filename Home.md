@@ -39,6 +39,10 @@ Why hide what we do if it's good? Instead, we admit to it.
 ## Problems To Be Addressed
   - how to avoid public bad responses to the plan
 
+## The Commercial Side
+
+While we're making sure that `#orphans-turned-tech-heroes` is realized, if we have the opportunity to make some spare cash, why not? We rope Disney in closer, with a public museum/lab/fun park about APIs, run by the youngest professionally trained software engineers in human history.
+
 
 
  
