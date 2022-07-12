@@ -71,7 +71,9 @@ moral philosophy: we are hardcore moral realists. We are also consequentialists.
 philosophy of science: of course we are scientific realists (just like most practicing scientists).
 
 
+## Future Goals
 
+All mammals should by default be in the realm of moral considerability. All graduates of our academy endorse this value.
 
 
 
