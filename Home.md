@@ -50,4 +50,8 @@ So, the books were a world-wide it, but nothing compared to this world-shaking `
   ## how to avoid public bad responses to the plan
   ## How To Get Our `#orphans-turned-tech-heroes` that have non-legal working ages their deserved accolades and money.
 
+# A Revolution In Culture
+
+In some ways, science fiction authors have been better analysts about the future than our current forecasters. So, let me tell you a little story. Imagine in a world in which the Harry Potter Magical API Institution is respected at the global level. Because our graduates take an oath to train just two students in the Free Free API Education methodology when they exit the program, before they die. And over time, just like those movies, well, not quite, but hey, better than sittin still.  
+
  
