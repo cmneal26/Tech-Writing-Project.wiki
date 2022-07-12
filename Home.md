@@ -36,9 +36,6 @@ This is a low-risk investment. Even if it totally bombed, the credibility and ot
 
 Why hide what we do if it's good? Instead, we admit to it. 
 
-## Problems To Be Addressed
-  - how to avoid public bad responses to the plan
-
 ## The Commercial Side
 
 While we're making sure that `#orphans-turned-tech-heroes` is realized, if we have the opportunity to make some spare cash, why not? We rope Disney in closer, with a public museum/lab/fun park about APIs, run by the youngest professionally trained software engineers in human history.
@@ -49,6 +46,8 @@ And the best part is, Disney will be so happy to have this easy public image fix
 
 So, the books were a world-wide it, but nothing compared to this world-shaking `#orphans-turned-tech-heroes`. 
 
-
+# Problems To Be Addressed
+  ## how to avoid public bad responses to the plan
+  ## How To Get Our `#orphans-turned-tech-heroes` that have non-legal working ages their deserved accolades and money.
 
  
