@@ -73,7 +73,8 @@ philosophy of science: of course we are scientific realists (just like most prac
 
 ## Future Goals
 
-- All mammals should by default be in the realm of moral considerability. All graduates of our academy endorse this value. 
+- All mammals should by default be in the realm of moral considerability. All graduates of our academy endorse this value.
+- So, here's a question that moral realists have to take very seriously. "If a cat, like a human, is one moral agent among many, why is a fish or a bacteria not also a moral agent?" 
 
 
 
