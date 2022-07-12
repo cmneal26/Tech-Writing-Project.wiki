@@ -10,7 +10,7 @@ Enter `The Harry Potter Magical API Academy`, an institution entirely under the 
 
 Our `#orphans-turned-tech-heroes` don't need to worry about unemployment when they get older because by that time they will be masters of a craft many aspire toward. In fact, employers will consider it a lucky day if they can rope in a graduate from the `Harry Potter Magical API Academy`  
 
-    
+## How Do We Finance This Grand Academy?    
 
  
 
