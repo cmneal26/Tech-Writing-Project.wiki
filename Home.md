@@ -60,4 +60,9 @@ This is funny. If we have nothing to hide, why should be apologize?
 
 In fact, let me introduce you to the "analytic philosophy stack" of The Harry Potter Magical API Institution. This is like a tech stack, but it's using the taxonomies of modern analytic philosophy, and not software engineering.
 
+logic: at the end of the day, formal logic is the king of modern analytic philosophy.
+epistemology: reliabilism (we recognize that non-human animals have knowledge, and that this externalist view, however antiquated is correct)
+metaphysics: we don't like it, but we must respect it. We know that, because the logical positivists and the verificationist criteria of meaning were the sad ends to this.
+ 
+
  
