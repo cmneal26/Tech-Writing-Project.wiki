@@ -8,6 +8,8 @@ In almost every country in the world, for all of human history, the average orph
 
 Enter `The Harry Potter Magical API Academy`, an institution entirely under the purview of the Free Free API Education company (sorry governments, we're a private institution and you cannot stop us from realizing `#orphans-turned-tech-heroes`). We take in orphans, from all over the world, and we enroll them in the academy. We eschew traditional education. We teach them how cool APIs are instead, and how to use them to change the world. Because we have more money than any orphanage ever in human history, and we've paid attention to the lessons of the past.
 
+Our `#orphans-turned-tech-heroes` don't need to worry about unemployment when they get older because by that time they will be masters of a craft many aspire toward. In fact, employers will consider it a lucky day if they can rope in a graduate from the `Harry Potter Magical API Academy`  
+
     
 
  
