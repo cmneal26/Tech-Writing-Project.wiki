@@ -70,6 +70,8 @@ moral philosophy: we are hardcore moral realists. We are also consequentialists.
 
 philosophy of science: of course we are scientific realists (just like most practicing scientists).
    - a note on this - just like the sportscaster is often better than the quarterback of conveying the game to external observers, the philosopher of science can be better at conveying what really matters about science to, well, anyone.
+   - funny thought. most practicing scientists don't know much about philosophy of science, and might not be well acquainted with the very methods they use every day in their experiments. 
+
 
 
 
